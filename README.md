@@ -68,3 +68,16 @@ npm run build
 ## Roadmap
 
 Project #95 of [Manzi's 100 Projects](https://github.com/Manzi-ol) - Phase 5: Flagship.
+
+## Deploy
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/Manzi-ol/ai-portfolio-builder)
+
+The repo ships a `render.yaml` blueprint, a `Procfile`, and a `Dockerfile`, so it can run on any container host:
+
+```bash
+docker build -t ai-portfolio-builder .
+docker run -p 3000:3000 -e PORT=3000 ai-portfolio-builder
+```
+
+Static hosting: https://manzi-ol.github.io/
